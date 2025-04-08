@@ -1,1 +1,1 @@
-Welcome to the basic_programming wiki!
+C 언어 기초
